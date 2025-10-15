@@ -1,0 +1,31 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background: rgb(75, 72, 72);
+}
+button{
+    background: rgb(210, 194, 194);
+    padding: 20px 20px;
+    border-radius: 4px;
+    color: white;
+    margin: 5px;
+    border: 2px solid grey;
+}
+button:hover{
+ scale: 1;
+ cursor: pointer;
+}
+
+#submit-ans:hover{
+    scale: 1.1;
+    transform: translate(0px 10px);
+}
+#correctans{
+    margin-top: 20px;
+    padding: 40px 40px;
+    color: rgb(250, 254, 254);
+     box-shadow: 0 8px 25px rgba(227, 118, 118, 0.15);
+}
